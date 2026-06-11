@@ -1,0 +1,31 @@
+close_date,sales_rep,state,account_segment,account_name,deal_value_usd
+02/03/2025,"Okafor, D.",GA,Enterprise,Northwind,81000
+01/04/2025,"Okafor, D.",GA,Enterprise,Apex Labs,63000
+02/05/2025,"Okafor, D.",GA,Enterprise,Ferrostar,36000
+03/05/2025,"Hendricks, W.",GA,SMB,Tarrow & Co,57000
+01/06/2025,"Hendricks, W.",GA,SMB,Vantage Civil,38000
+01/07/2025,"Martinez, J.",TX,Enterprise,Praxa Retail,114750
+03/08/2025,"Martinez, J.",TX,Enterprise,Soluna Energy,89250
+01/09/2025,"Martinez, J.",TX,Enterprise,Granite Freight,51000
+02/09/2025,"Martinez, J.",TX,SMB,Madrigal Foods,46800
+03/10/2025,"Martinez, J.",TX,SMB,Pico Devices,31200
+01/11/2025,"Singh, P.",IL,Enterprise,Ferrostar,76500
+03/12/2025,"Singh, P.",IL,Enterprise,Bluepeak,59500
+01/13/2025,"Singh, P.",IL,Enterprise,Quanta Foods,34000
+01/13/2025,"Whitfield, M.",IL,SMB,Mistral Air,49200
+01/14/2025,"Whitfield, M.",IL,SMB,Corvid Systems,32800
+02/15/2025,"Chen, A.",OH,Enterprise,Granite Freight,87750
+02/16/2025,"Chen, A.",OH,Enterprise,Orchid Hotels,68250
+01/17/2025,"Chen, A.",OH,Enterprise,Zephyr Sports,39000
+01/17/2025,"Chen, A.",OH,SMB,Northwind,42000
+01/18/2025,"Chen, A.",OH,SMB,Apex Labs,28000
+03/19/2025,"O'Brien, K.",CO,Enterprise,Quanta Foods,72000
+02/20/2025,"O'Brien, K.",CO,Enterprise,Helix Med,56000
+01/21/2025,"O'Brien, K.",CO,Enterprise,Tarrow & Co,32000
+03/21/2025,"Reyes, T.",CO,SMB,Praxa Retail,52800
+01/22/2025,"Reyes, T.",CO,SMB,Soluna Energy,35200
+01/23/2025,"Lindqvist, S.",OR,Enterprise,Zephyr Sports,67500
+03/24/2025,"Lindqvist, S.",OR,Enterprise,Kestrel Bank,52500
+03/25/2025,"Lindqvist, S.",OR,Enterprise,Madrigal Foods,30000
+03/25/2025,"Boateng, K.",OR,SMB,Ferrostar,43200
+01/26/2025,"Boateng, K.",OR,SMB,Bluepeak,28800

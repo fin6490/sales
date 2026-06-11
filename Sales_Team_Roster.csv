@@ -1,0 +1,13 @@
+employee_id,rep_name,segment,territory_state,hire_date,annual_quota_usd
+EMP-101,"Okafor, Daniel T.",Enterprise,Georgia,2019-03-11,820000
+EMP-102,"Hendricks, William J.",SMB,Georgia,2021-07-02,430000
+EMP-103,"Martinez, Julia R.",Enterprise,Texas,2018-10-29,900000
+EMP-104,"Martinez, Jorge",SMB,Texas,2022-01-17,450000
+EMP-105,"Singh, Priya K.",Enterprise,Illinois,2020-05-04,780000
+EMP-106,"Whitfield, Marcus D.",SMB,Illinois,2021-11-23,410000
+EMP-107,"Chen, Alice M.",Enterprise,Ohio,2017-08-14,850000
+EMP-108,"Chen, Andrew",SMB,Ohio,2023-02-06,400000
+EMP-109,"O'Brien, Katherine L.",Enterprise,Colorado,2019-12-09,760000
+EMP-110,"Reyes, Tomas E.",SMB,Colorado,2022-06-30,420000
+EMP-111,"Lindqvist, Sara",Enterprise,Oregon,2020-09-21,740000
+EMP-112,"Boateng, Kwame A.",SMB,Oregon,2023-04-12,390000
